@@ -1,5 +1,5 @@
-import SpinWheel from "./components/SpinWheel";
+import WordleGame from "./components/WordleGame";
 
 export default function Home() {
-  return <SpinWheel />;
+  return <WordleGame />;
 }
